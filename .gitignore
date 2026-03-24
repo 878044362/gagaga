@@ -1,0 +1,32 @@
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+**/dist/
+
+# Environment variables (Crucial for security!)
+.env
+backend/.env
+
+# Temporary files and folders
+tmp_*/
+backend/tmp_*/
+*.docx
+!backend/templates/*.docx
+
+# Uploads (usually test data)
+backend/uploads/meetings/*
+!backend/uploads/meetings/.gitkeep
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
